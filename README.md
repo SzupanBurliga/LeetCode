@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SzupanBurliga/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2392-successful-pairs-of-spells-and-potions](https://github.com/SzupanBurliga/LeetCode/tree/master/2392-successful-pairs-of-spells-and-potions) |
 | [3437-maximum-total-damage-with-spell-casting](https://github.com/SzupanBurliga/LeetCode/tree/master/3437-maximum-total-damage-with-spell-casting) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SzupanBurliga/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3120-count-the-number-of-special-characters-i](https://github.com/SzupanBurliga/LeetCode/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3233-maximize-the-number-of-partitions-after-operations](https://github.com/SzupanBurliga/LeetCode/tree/master/3233-maximize-the-number-of-partitions-after-operations) |
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/SzupanBurliga/LeetCode/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SzupanBurliga/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
